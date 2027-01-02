@@ -1,22 +1,22 @@
 {
   "username": "shikhar11x",
-  "generated_at": "2027-01-01T14:56:57Z",
+  "generated_at": "2027-01-02T13:43:51Z",
   "range": {
+    "start": "2025-12-28",
+    "end": "2027-01-02"
+  },
+  "total_contributions": 4172,
+  "active_days": 370,
+  "avg_per_active_day": 11.3,
+  "current_streak": {
+    "length": 370,
     "start": "2025-12-28",
     "end": "2027-01-01"
   },
-  "total_contributions": 4171,
-  "active_days": 369,
-  "avg_per_active_day": 11.3,
-  "current_streak": {
-    "length": 369,
-    "start": "2025-12-28",
-    "end": "2026-12-31"
-  },
   "longest_streak": {
-    "length": 369,
+    "length": 370,
     "start": "2025-12-28",
-    "end": "2026-12-31"
+    "end": "2027-01-01"
   },
   "best_day": {
     "date": "2026-11-30",
@@ -77,7 +77,7 @@
     },
     {
       "month": "2027-01",
-      "total": 0
+      "total": 1
     }
   ],
   "days": [
@@ -1928,6 +1928,11 @@
     },
     {
       "date": "2027-01-01",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2027-01-02",
       "count": 0,
       "level": 0
     }
